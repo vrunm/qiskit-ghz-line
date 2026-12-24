@@ -1,0 +1,29 @@
+qubits circuit    CZ(min-max) CZdepth(min-max) success_gates success_gates+idle
+     4 star       4-6        4-6            0.965         0.962
+     4 chain      3-3        3-3            0.977         0.974
+     4 middle-out 3-3        2-2            0.976         0.976
+     6 star       8-14       8-14           0.936         0.921
+     6 chain      5-5        5-5            0.958         0.949
+     6 middle-out 5-5        3-3            0.956         0.955
+     8 star       16-22       16-22           0.869         0.825
+     8 chain      7-7        7-7            0.942         0.924
+     8 middle-out 7-7        4-4            0.944         0.939
+    10 star       16-28       16-28           0.867         0.813
+    10 chain      9-9        9-9            0.927         0.894
+    10 middle-out 9-9        5-5            0.927         0.917
+    12 star       20-24       20-24           0.835         0.755
+    12 chain      11-11       11-11           0.913         0.863
+    12 middle-out 11-11       6-6            0.912         0.893
+    14 star       24-28       24-28           0.806         0.700
+    14 chain      13-13       13-13           0.896         0.828
+    14 middle-out 13-13       7-7            0.896         0.868
+    16 star       28-32       28-32           0.779         0.642
+    16 chain      15-15       15-15           0.880         0.791
+    16 middle-out 15-15       8-8            0.880         0.843
+
+16 qubits, success share at different idle error rates
+0.002 star 0.642, chain 0.791, middle-out 0.843
+0.005 star 0.482, chain 0.674, middle-out 0.790
+0.01 star 0.309, chain 0.519, middle-out 0.709
+4-qubit star figure (seed 7): 6 CZ
+4-qubit middle figure (seed 7): 3 CZ

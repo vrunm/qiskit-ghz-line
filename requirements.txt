@@ -1,0 +1,4 @@
+qiskit==2.6.3
+qiskit-aer==0.18.4
+matplotlib==3.11.2
+pylatexenc==2.11
